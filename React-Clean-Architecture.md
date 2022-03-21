@@ -13,7 +13,8 @@ Typescript, Webpack, React, React-Native, Recoil, Styled-Components
 > https://github.com/falsy/react-with-clean-architecture/tree/v1.8.1
 
 ## Clean Architecture
-![Alt Clean architecture](/_readme/clean-architecture.png)
+![image](https://user-images.githubusercontent.com/46742154/159224017-ddf5c5ca-71b1-458f-9436-17e57edaeb2c.png)
+
 다양한 아키텍처들이 그러하듯 클린 아키텍처가 갖는 기본의 목적 역시 관심사를 분리하는 것입니다. 각각의 관심사에 따라 계층을 나누고, 세부 구현이 아닌 도메인 중심으로 설계하며, 내부 영역이 프레임워크나 데이터베이스 UI 등의 외부 요소에 의존하지 않도록 합니다.   
   
 * 세부 구현 영역과 도메인 영역을 구분합니다.
@@ -22,7 +23,7 @@ Typescript, Webpack, React, React-Native, Recoil, Styled-Components
 * 고수준, 저수준 모듈 모두 추상화에 의존합니다.
 
 ## Communitaction Flow
-![Alt Communitaction Flow](/_readme/communication-flow-v8.png)
+![image](https://user-images.githubusercontent.com/46742154/159224203-dc51ba1d-5a92-479a-9825-b83032694e7f.png)
 간단하게 다이어그램으로 표현하면 위와 같습니다.
 
 ### Session
@@ -33,7 +34,7 @@ Typescript, Webpack, React, React-Native, Recoil, Styled-Components
 'Components'에서는 상태 관리 매니저에 'Entity' 데이터 또는 'View Model'로 캡슐화 한 데이터를 기억하고, 데이터의 상태 변화에 따라 View를 다시 그립니다.
 
 ## Inversion of Control
-![Alt Communitaction Flow](/_readme/inversion-of-control-v2.png)
+![image](https://user-images.githubusercontent.com/46742154/159224269-1dbf48bf-f994-4179-b5dc-cf05afc2b0e9.png)
 'Repository'의 경우 Adapter 레이어에 해당하기 때문에 'Use Case'에서는 'Repository'에 대해서 알아서는 안됩니다. 그렇기 때문에 'Use Case'에서는 Domain 레이어 Repository Interface를 가지고 구현하며, 이는 이후에 Dependency Injection를 통해 동작합니다.
 
 
@@ -75,8 +76,8 @@ Typescript, Webpack, React, React-Native, Recoil, Styled-Components
 * 컴포넌트의 디렉토리 구조는 서비스 또는 구성원 간 약속된 형식으로 자유롭게 구성합니다.
 
 ## Screenshots
-![Alt Screenshot 1](/_readme/screenshot_1.jpg)
-![Alt Screenshot 2](/_readme/screenshot_2.jpg)
+![image](https://user-images.githubusercontent.com/46742154/159224371-f6b21665-0020-48e6-bbc9-c318747b132b.png)
+![image](https://user-images.githubusercontent.com/46742154/159224417-01a4cf04-bed8-4490-bffd-e6cf4a22c833.png)
 
 ## Alias
 ### Web
