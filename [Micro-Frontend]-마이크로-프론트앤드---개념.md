@@ -1,9 +1,10 @@
 마이크로 프론트앤드는 마이크로 서비스처럼 전체 화면을 작동할 수 있는 단위로 나누어 개발한 후 서로 조립하는 방식이다. 여기서 작동 단위에 사용된 프론트앤드 프레임워크로 Angular 이든, React 또는 Vue 또는 Vanilla 자바스크립트에 상관하지 않고 조합 가능한 방법을 제공한다. 본글에서는 마이크로 프론트앤드 개발 방법중 Angular 프레임워크를 사용하면서 Web Components를 사용한 통합 방법에 대핸 알아보자.
 
  
+![image](https://user-images.githubusercontent.com/46742154/159232695-bbfb6c1d-ad55-4293-b42b-b3033fa44db4.png)
 
 
-## 마이크로 프론트앤드 기반 독립된 팀별 애플리케이션 개발
+### 마이크로 프론트앤드 기반 독립된 팀별 애플리케이션 개발
  
 
  
@@ -30,6 +31,8 @@ Thoughtworks의 Technology Radar에 의하면 Micro Frontend가 현재 적용 �
  
 
 ## Micro Frontend 통합 방법
+
+![image](https://user-images.githubusercontent.com/46742154/159232810-f45f74e0-8550-4b89-9156-f6a26552ce47.png)
 
 독립적인 개발 및 배포
 마이크로 프론앤드 방식으로 개발 후 각 단위 애플리케이션을 어떻게 통합할지 고려해야 한다. 통합할 때는 각 화면을 조합하는 컨테이너 애플리케이션이 있고, 그 하부에 들어가는 단위 애플리케이션이 존재한다. (참조)
@@ -64,14 +67,15 @@ UI 스타일 일관성은 UI Component Library를 만들어 대응한다.
 BFF(Backend for Frontend Pattern) 패턴으로 프론트앤드 전용 API를 갖는다. 
 별도의 데이터베이스를 가질 수도 있다.
 로그인은 인증 정보는 통합하는 Container가 소유한다. 
+![image](https://user-images.githubusercontent.com/46742154/159232893-3937fe76-76e0-46cc-8d94-e045ffe61627.png)
 
-## 프론트앤드와 백앤드의 구조화
+### 프론트앤드와 백앤드의 구조화
  
 
  
 
 참조
-https://micro-frontends.org/
+### https://micro-frontends.org/
 
  
 Micro Frontends - extending the microservice idea to frontend development
@@ -89,7 +93,8 @@ How to split up your large, complex, frontend codebases into simple, composable,
 martinfowler.com
 번역글: https://medium.com/@juyeon.kate/micro-frontends-%EB%B2%88%EC%97%AD%EA%B8%80-1-5-29c80baf5df
 
- 
+
+
 Micro Frontends 번역글 1/5
 
 이 글은, https://martinfowler.com/articles/micro-frontends.html 페이지를 번역한 글 입니다.
